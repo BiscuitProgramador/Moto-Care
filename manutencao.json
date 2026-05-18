@@ -1,0 +1,117 @@
+{
+    "Mangueira de Combustível": {
+        "cor": "#ff9100",
+        "tempo": "Verificar a cada 5000 km ou 6 meses.\n\nRecomendação:\nVerificar se há rachaduras, ressecamento ou vazamentos. Substituir a cada 4 anos se necessário.",
+        "ultima_troca": "10000km"
+    },
+    "Vela": {
+        "cor": "#e91e63",
+        "tempo": "Inspecionar/Limpar a cada 5.000 km. Substituir a cada 10.000 km.\n\nEspecificação:\nAjustar a folga dos eletrodos para 0.8 mm - 0.9 mm.",
+        "ultima_troca": "50km 10/09/26"
+    },
+    "Folga de Válvulas": {
+        "cor": "#9c27b0",
+        "tempo": "Verificar e ajustar a cada 5.000 km ou 6 meses(com o motor frio).\n\nEspecificação:\nAdmissão: 0.08 - 0.12 mm | Escapamento: 0.12 - 0.16 mm. Evita batidas e perda de potência."
+    },
+    "Filtro de Ar": {
+        "cor": "#4caf50",
+        "tempo": "Substituir a cada 15.000 km.\n\nRecomendação:\nElemento de papel oleado. Não limpar com ar comprimido. Substituir com maior frequência se rodar em locais muito poeirentos ou úmidos."
+    },
+    "Bateria": {
+        "cor": "#e0e0e0",
+        "tempo": "Verificar a cada 6.000 km ou 12 meses.\n\nRecomendação:\nInspecionar a carga e o aperto dos terminais. Sendo selada (VRLA), não requer abastecimento de água destilada."
+    },
+    "Freio Dianteiro (Disco)": {
+        "cor": "#00e676",
+        "tempo": "Verificar o funcionamento e vazamentos a cada 5.000 km.\n\nRecomendação:\nSubstituir as pastilhas de freio se atingirem o limite de desgaste. Trocar o fluido de freio a cada 2 anos."
+    },
+    "Freio Traseiro (Tambor)": {
+        "cor": "#00eed6",
+        "tempo": "Verificar o funcionamento e ajustar a folga a cada 5.000 km.\n\nRecomendação:\nSubstituir as sapatas de freio se o indicador de desgaste atingir a linha limite. Ajustar a folga do pedal."
+    },
+    "Mangueiras de Freio": {
+        "cor": "#00796b",
+        "tempo": "Verificar se há rachaduras ou danos a cada 5.000 km.\n\nRecomendação:\nSubstituir as mangueiras de freio de borracha a cada 4 anos para evitar perda de pressão hidráulica."
+    },
+    "Rodas (Pneus)": {
+        "cor": "#607d8b",
+        "tempo": "Verificar profundidade da banda de rodagem e danos a cada 5.000 km.\n\nRecomendação:\nCalibrar semanalmente (Frio). Dianteiro: 22 psi | Traseiro: 25 psi (ou 29 psi com garupa). Substituir se atingir o TWI."
+    },
+    "Rolamentos das Rodas": {
+        "cor": "#455a64",
+        "tempo": "Verificar a folga e o funcionamento a cada 6.000 km ou 12 meses.\n\nRecomendação:\nVerificar se há jogo ou rotação áspera nas rodas dianteira e traseira. Substituir se necessário."
+    },
+    "Rolamentos do Braço Oscilante": {
+        "cor": "#37474f",
+        "tempo": "Verificar folga a cada 12.000 km. Lubrificar a cada 24.000 km.\n\nRecomendação:\nLubrificar os eixos e buchas da balança traseira com graxa à base de sabão de lítio."
+    },
+    "Corrente": {
+        "cor": "#ffeb3b",
+        "tempo": "Lubrificar e ajustar a cada 500 km ou após pilotar na chuva.\n\nEspecificação:\nLimpar a relação e lubrificar com óleo de transmissão SAE 90 ou spray adequado. Manter a folga livre entre 20 mm e 30 mm."
+    },
+    "Caixa de Direção": {
+        "cor": "#ffc107",
+        "tempo": "Verificar folga a cada 6.000 km. Lubrificar a cada 12.000 km.\n\nRecomendação:\nVerificar se há pontos presos ou folgas no guidão. Lubrificar os rolamentos/esferas com graxa de sabão de lítio."
+    },
+    "Fixações do Chassi": {
+        "cor": "#795548",
+        "tempo": "Verificar o aperto de todos os parafusos e porcas vitais a cada 3.000 km.\n\nRecomendação:\nGarantir o torque correto nos suportes do motor, eixos das rodas, suspensão e cavaletes."
+    },
+    "Cavalete Lateral e Central": {
+        "cor": "#5d4037",
+        "tempo": "Verificar o funcionamento e lubrificar a cada 3.000 km.\n\nRecomendação:\nLubrificar os pontos de articulação e molas com graxa para garantir recolhimento suave e seguro."
+    },
+    "Interruptor do Cavalete Lateral": {
+        "cor": "#8d6e63",
+        "tempo": "Verificar o funcionamento a cada 3.000 km.\n\nRecomendação:\nTestar o sistema de corte do motor. Se o cavalete estiver abaixado e uma marcha for engatada, o motor deve desligar."
+    },
+    "Garfo Dianteiro (Suspensão)": {
+        "cor": "#2196f3",
+        "tempo": "Verificar o funcionamento e vazamentos de óleo a cada 6.000 km.\n\nRecomendação:\nInspecionar os tubos internos contra riscos. Substituir o óleo hidráulico e retentores se houver vazamento."
+    },
+    "Amortecedores Traseiros": {
+        "cor": "#1565c0",
+        "tempo": "Verificar o funcionamento e vazamentos a cada 6.000 km.\n\nRecomendação:\nInspecionar visualmente se há vazamento de óleo nos retentores ou deformação nas molas traseiras."
+    },
+    "Óleo": {
+        "cor": "#00adb5",
+        "tempo": "Substituir a cada 3.000 km ou 6 meses (o que ocorrer primeiro).\n\nEspecificação:\nYamalube 10W-40 4T (API SL / JASO MA2). Capacidade: 1,00 L na troca periódica. Verificar nível semanalmente."
+    },
+    "Peneira de Óleo do Motor": {
+        "cor": "#005662",
+        "tempo": "Limpar a cada 12.000 km.\n\nRecomendação:\nRemover a tampa lateral para limpar a tela do filtro de óleo primário contra resíduos metálicos e embreagem."
+    },
+    "Caixa de Câmbio": {
+        "cor": "#ff5722",
+        "tempo": "Verificar funcionamento a cada 3.000 km.\n\nNota do Manual:\nA lubrificação das engrenagens do câmbio e embreagem utiliza o próprio óleo do motor. Trocas no prazo evitam marchas duras."
+    },
+    "Embreagem": {
+        "cor": "#d84315",
+        "tempo": "Verificar o funcionamento e ajustar a folga do manete a cada 3.000 km.\n\nRecomendação:\nAjustar a folga livre na ponta do manete para 10 mm - 15 mm. Substituir o cabo se houver desfiamento."
+    },
+    "Sistema de Injeção Eletrônica": {
+        "cor": "#ab47bc",
+        "tempo": "Ajustar a rotação de marcha lenta a cada 3.000 km.\n\nRecomendação:\nVerificar códigos de erro na ferramenta de diagnóstico Yamaha se a luz da injeção (FI) piscar no painel."
+    },
+    "Escapamento e Catalisador": {
+        "cor": "#ef5350",
+        "tempo": "Verificar aperto e vazamentos de gases a cada 6.000 km.\n\nRecomendação:\nInspecionar o protetor térmico e se há ferrugem excessiva ou furos na estrutura do silenciador."
+    },
+    "Cabos de Comando (Acel./Embr.)": {
+        "cor": "#ffee58",
+        "tempo": "Lubrificar e verificar danos a cada 3.000 km.\n\nRecomendação:\nAplicar lubrificante de cabos de base sintética para evitar travamentos. Substituir se houver fios partidos."
+    },
+    "Manopla do Acelerador": {
+        "cor": "#fff59d",
+        "tempo": "Verificar o funcionamento e a folga do cabo a cada 3.000 km.\n\nRecomendação:\nAjustar a folga da manopla para 3.000 - 5.000 mm. Garantir que retorne sozinha ao soltar em qualquer posição do guidão."
+    },
+    "Luzes e Piscas (Elétrica)": {
+        "cor": "#ffffff",
+        "tempo": "Verificar o funcionamento de todo o sistema elétrico a cada 3.000 km.\n\nRecomendação:\nTestar farol (alto/baixo), lanterna traseira, luz de freio, indicadores de direção, buzina e facho do farol."
+    },
+    "Sistema de Controle de Emissões": {
+        "cor": "#26a69a",
+        "tempo": "Verificar o sistema de indução de ar (AIS) a cada 12.000 km.\n\nRecomendação:\nInspecionar as válvulas de palheta e mangueiras para garantir o corte correto de emissões de gases nocivos.",
+        "ultima_troca": "9000km 13/02/2026"
+    }
+}
